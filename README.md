@@ -15,6 +15,15 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mousawm&show_icons=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=mousawm&show_icons=true&theme=dark_github" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=mousawm&show_icons=true" />
+  <img alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=mousawm&show_icons=true" />
+</picture>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=mousawm)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mousawm&theme=github-dark-blue" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=mousawm" />
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=mousawm" />
+</picture>
+
